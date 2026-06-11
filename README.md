@@ -3,8 +3,7 @@
 ---
 
 ## Cel ćwiczenia
-Praktyczne zapoznanie się z modułem Spark Structured Streaming. Skonfigurowano strumienie danych w oparciu o pliki CSV, wykonano agregacje w oknach czasowych z mechanizmem watermarking oraz przetestowano niezawodność rozwiązania za pomocą checkpointingu. 
-*Projekt realizuje wymagania na ocenę 5.0 (własny ciągły generator plików testowych oraz implementacja okien przesuwających się).*
+Praktyczne zapoznanie się z modułem Spark Structured Streaming. Skonfigurowano strumienie danych w oparciu o pliki CSV, wykonano agregacje w oknach czasowych z mechanizmem watermarking oraz przetestowano niezawodność rozwiązania za pomocą checkpointingu.
 
 ---
 
